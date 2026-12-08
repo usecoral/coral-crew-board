@@ -2,9 +2,13 @@
 
 A crew room for your agents: a dark green board beside the terminal with a card per agent, a header strip that turns the board, and a Today tally under the sidebar.
 
-![Crew Board in Coral Terminal](preview.png)
+![Coral Terminal on Crew Board, in Light](preview.png)
 
-A layout for [Coral Terminal](https://usecoral.app). The picture is drawn by Coral from these files, with sample agents.
+In Dark:
+
+![Coral Terminal on Crew Board, in Dark](screenshots/dark.png)
+
+A layout for [Coral Terminal](https://usecoral.app). Real screenshots of Coral Terminal on Crew Board, with Coral's sample projects.
 
 ## Install
 
@@ -25,6 +29,7 @@ Coral checks it and shows a card before anything is added. **Undo** takes it out
 
 - `layouts/crew-board.json`: the sidebar with a Today block under it, a 300 pt board beside the terminal, and a header strip over it.
 - `mods/crew-board/`: one mod that draws all three blocks.
+- `screenshots/`: the Dark screenshot.
 - `RECIPE.md`: the brief an agent can rebuild it from with an empty folder.
 
 ## What it can do
