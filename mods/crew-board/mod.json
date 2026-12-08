@@ -1,0 +1,8 @@
+{
+  "id": "crew-board",
+  "name": "Crew Board",
+  "kind": "mod",
+  "version": "0.1.0",
+  "api": 1,
+  "slots": ["window"]
+}

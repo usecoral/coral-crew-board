@@ -1,0 +1,22 @@
+{
+  "name": "crew-board", "api": 2, "title": "Crew Board",
+  "root": { "id": "root", "type": "row", "children": [
+    { "id": "side", "type": "column", "children": [
+      { "id": "sidebar", "type": "block", "content": "coral/sidebar" },
+      { "id": "today", "type": "block", "size": { "px": 132 }, "content": { "mod": "crew-board", "props": { "role": "today" } } } ] },
+    { "id": "work", "type": "column", "children": [
+      { "id": "bar", "type": "block", "content": "coral/topbar" },
+      { "id": "body", "type": "row", "children": [
+        { "id": "board", "type": "stack", "size": { "px": 300 }, "active": "wall", "children": [
+          { "id": "wall", "type": "block", "content": { "mod": "crew-board", "props": { "role": "wall" } } },
+          { "id": "shift", "type": "block", "content": { "mod": "crew-board", "props": { "role": "shift" } } } ] },
+        { "id": "live", "type": "column", "children": [
+          { "id": "strip", "type": "block", "size": { "px": 44 }, "content": { "mod": "crew-board", "props": { "role": "header" } } },
+          { "id": "main", "type": "block", "content": "coral/canvas" } ] } ] } ] } ] },
+  "sidebar": ["coral/project-header", "coral/new-agent", "coral/overview", "coral/tabs", "coral/projects"],
+  "topbar": {
+    "leading": ["coral/sidebar-toggle"],
+    "center": ["coral/search"],
+    "trailing": ["coral/pick", "coral/needs-you", "coral/servers", "coral/connections"]
+  }
+}
